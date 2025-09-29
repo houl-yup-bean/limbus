@@ -1,0 +1,20 @@
+[
+    {
+        "productId": 1,
+        "productName": "그 비스크 돌은 사랑은 한다 애니 2기 10화 고죠 와카나가 마린 집에서 하룻 밤 지내고 갈 때 마린이 입으라고 준 시즈쿠땅이 그려진 마린이 갖고있는 유일한 남성사이즈 후드티",
+        "price": 120000,
+        "imgUrl": "gojowakanahoodImg"
+    },
+    {
+        "productId": 2,
+        "productName": "케이온 주인공인 유이가 겨울만 되면 주섬주섬 꺼내서 목에 거는 양 끝이 웃는 얼굴로 일본 날씨 인형인 테루테루보즈를 연상케 하는 목도리",
+        "price": 60000,
+        "imgUrl": "konMufflerImg"
+    },
+    {
+        "productId": 3,
+        "productName": "봇치더록 하면 빼먹을 수 없는 주인공인 고토 히토리가 항상 입고다니는 이정도면 피부가 아닐까 싶고 언제 빠는지도 모르겠는 봇치의 핑크 져지",
+        "price": 50000,
+        "imgUrl": "botchinoJerseyImg"
+    }
+]
